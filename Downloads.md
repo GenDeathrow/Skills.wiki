@@ -4,5 +4,5 @@
 [Download][downloads-1.8] | [Changelog](https://github.com/GenDeathrow/Skills/wiki/Full-Change-Log) | [Files](http://minecraft.curseforge.com/mc-mods/230236-enviromine/files) | [Bug Reports](https://github.com/GenDeathrow/Skills/issues)
 
 
-[downloads-1.8]: https://drone.io/github.com/GenDeathrow/Skills/files/build/libs/Skillz-0.1.8.jar
-[build-1.8]: https://drone.io/github.com/GenDeathrow/Skills/43
+[downloads-1.8]: https://drone.io/github.com/GenDeathrow/Skills/files/build/libs/Skillz-0.1.9.jar
+[build-1.8]: https://drone.io/github.com/GenDeathrow/Skills/44
