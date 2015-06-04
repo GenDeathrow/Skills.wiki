@@ -1,6 +1,6 @@
 ###Minecraft 1.8:  
 **Last Build:** [![Build Status](https://drone.io/github.com/GenDeathrow/Skills/status.png)]
-[build-1.8] | v[<build-number-1.8> 0.1.9 </build-number-1.8>][downloads-1.8] | <build-date-1.8>Wed Jun  3 07:03:58 UTC 2015</build-date-1.8>  
+[build-1.8] | v[<build-number-1.8> 0.1.9 </build-number-1.8>][downloads-1.8] | <build-date-1.8>Thu Jun  4 02:53:27 UTC 2015</build-date-1.8>  
 [Download][downloads-1.8] | [Changelog](https://github.com/GenDeathrow/Skills/wiki/Full-Change-Log) | [Files](https://drone.io/github.com/GenDeathrow/Skills/files) | [Bug Reports](https://github.com/GenDeathrow/Skills/issues)
 
 
