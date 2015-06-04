@@ -12,6 +12,5 @@ This game is not going to be set of predefined set of classes. Players will be a
 
 I want to do a lot with this mod, and I have already decided to break parts of this mod off to be some stand alone mods. I hope you enjoy it. Be Aware... this is still in Alpha, it is not optimized to work with other mods, and will be very buggy. You can help me by posting in the [Issue Tracker](https://github.com/GenDeathrow/Skills/issues)
 
-Check out Current Skills
-[Current Skill List](https://github.com/GenDeathrow/Skills/wiki/Current-Skills)
+Check out [Current Skill List](https://github.com/GenDeathrow/Skills/wiki/Current-Skills)
 
