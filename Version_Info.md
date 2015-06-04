@@ -1,4 +1,4 @@
-**Next Build:** <build>Patch</build> Update
+**Next Build:** <build>Minor</build> Update
 
 **Current Version:** v<version-1.8>0.1.11</version-1.8> [![Build Status](https://drone.io/github.com/GenDeathrow/Skills/status.png)](https://drone.io/github.com/GenDeathrow/Skills/latest)
 
