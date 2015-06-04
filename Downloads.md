@@ -4,5 +4,5 @@
 [Download][downloads-1.8] | [Changelog](https://github.com/GenDeathrow/Skills/wiki/Full-Change-Log) | [Files](https://drone.io/github.com/GenDeathrow/Skills/files) | [Bug Reports](https://github.com/GenDeathrow/Skills/issues)
 
 
-[downloads-1.8]: https://drone.io/github.com/GenDeathrow/Skills/files/build/libs/Skillz-0.1.9.jar
-[build-1.8]: https://drone.io/github.com/GenDeathrow/Skills/44
+[downloads-1.8]: https://drone.io/github.com/GenDeathrow/Skills/files/build/libs/Skillz-0.1.11
+[build-1.8]: https://drone.io/github.com/GenDeathrow/Skills/46
