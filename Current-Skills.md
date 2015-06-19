@@ -47,3 +47,19 @@ This skill is used any time a player uses a weapon combat based skill. Tactics w
 
 ### Parry
 Parry is your Defense skill, how well you can dodge or take a hit. When a mob attacks their combat skill vs. your parry skill. If you when they do either 0 dmg, or minimal dmg.
+
+
+## Crafting
+
+### Blacksmith
+Blacksmiths will be able to craft all your metal tools and armor. Including other various items. Smelting currently doesn't require a skill level, but craft does. Mining is well matched with the blacksmith.
+
+### Woodworker / Masonry
+These guys will be crafting any and all blocks related to wood or stone.
+
+### Fletcher 
+When it comes to bows, these guys make the best. Anything bow related will be crafted from these guys. Bows will be expanded in the base mod, adding new bow types.
+
+### Cooking
+Cooking will get expanded some so that food will have a bigger purpose. And giving Farmers a reason to increase his skill. 
+ 
