@@ -49,6 +49,8 @@ This skill is used any time a player uses a weapon combat based skill. Tactics w
 Parry is your Defense skill, how well you can dodge or take a hit. When a mob attacks their combat skill vs. your parry skill. If you when they do either 0 dmg, or minimal dmg.
 
 
+***
+
 ## Crafting
 
 ### Blacksmith
